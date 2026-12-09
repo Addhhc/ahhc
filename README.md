@@ -28,7 +28,7 @@ Requires `make`, `sed`, `git` and (for `serve`) `python3`. Works on macOS, Linux
 All URLs (canonical, Open Graph, Twitter, JSON-LD, robots.txt, sitemap.xml, CNAME) are derived from `config.mk`, so the domain is changed in one place:
 
 ```make
-DOMAIN    ?= www.addhomehealthcare.com   # hostname only
+DOMAIN    ?= www.addhhcare.com   # hostname only
 BASE_PATH ?= /                           # "/" for a custom domain or user site
 USE_CNAME ?= 1                           # writes dist/CNAME so GitHub keeps the domain
 ```

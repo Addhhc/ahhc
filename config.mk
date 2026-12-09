@@ -5,9 +5,9 @@
 # ---------------------------------------------------------------
 
 # Public hostname of the site (no scheme, no trailing slash).
-#   Custom domain:        www.addhomehealthcare.com
+#   Custom domain:        www.addhhcare.com
 #   Plain GitHub Pages:   <username>.github.io
-DOMAIN      ?= www.addhomehealthcare.com
+DOMAIN      ?= www.addhhcare.com
 
 # Path under the domain where the site is served.
 #   Custom domain or user/organization site:   /

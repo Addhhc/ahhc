@@ -73,6 +73,5 @@ Every later update is just `make deploy`.
 - **Social preview image**: add `site/assets/og-image.jpg` (1200×630). The `og:image` / `twitter:image` tags already point at it.
 - **Contact form**: set the form `action` to your form backend (Formspree, Basin, Getform…). GitHub Pages has no server. The page shows the success message after a successful submission; a honeypot field (`_gotcha`) is included.
 - **Business hours**: currently Monday–Friday 9:00 AM–5:00 PM (from the content draft); confirm, in the page and in the JSON-LD block.
-- **Privacy Policy / Terms of Use** links point to `#privacy` / `#terms`; add real pages.
 - **Photos** are hotlinked from Unsplash (free licence). For production, download the ones you keep into `site/assets/` and update the `src` paths so the site doesn't depend on a third-party CDN.
 - Confirm service definitions (IHSS, LST), eligibility and licensing claims per the content document's pre-publication checklist.
